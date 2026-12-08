@@ -1,7 +1,12 @@
 {
-  "generatedAt": "2026-12-01T09:47:52.585Z",
+  "generatedAt": "2026-12-08T07:01:18.983Z",
   "reviewRequired": true,
-  "errors": [],
+  "errors": [
+    {
+      "query": "Podcast 甄選 台灣",
+      "error": "Google News RSS HTTP 429"
+    }
+  ],
   "candidates": [
     {
       "id": "discovery-5omT6YCgcG9kY2FzdO",
@@ -18,7 +23,7 @@
       "title": "打造Podcast界金鐘獎！第二屆鬧鐘獎12月登陸石垣島 五大評審長攜手AI評選 - ENN台灣電報",
       "link": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE05UHZnTUhwWjlYcGV2UVJGU254cEZETkkzRXZnZk9pa19sX1RDbUlnWnRaN3VjdmlMQlE?oc=5",
       "publishedAt": "2026-11-25",
-      "matchedQuery": "Podcast 報名 台灣",
+      "matchedQuery": "Podcast 獎 台灣",
       "status": "review_needed",
       "note": null,
       "officialUrl": null
@@ -28,7 +33,7 @@
       "title": "【Podcast】台商西進潮落幕後，看見留下來的人如何生活：專訪《迴山》林佑恩、莊淳淨，如何在家庭裂痕裡練習靠近 - 報導者The Reporter",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ac0h1YU41QXpSMzk3OF9lRnc3MDk4RXVWcUMzUlJ0M1JWeG5xSG9XZGRaZTdPS2ZDbG5mWWFVYklNRVBLRTZsLUxCREhQZC1pSTB5UlNiVXdScEE?oc=5",
       "publishedAt": "2026-11-19",
-      "matchedQuery": "Podcast 獎 香港",
+      "matchedQuery": "播客 獎 台灣",
       "status": "review_needed",
       "note": null,
       "officialUrl": null
@@ -54,20 +59,40 @@
       "officialUrl": null
     },
     {
-      "id": "discovery-5Y2a5oGp6buY6KqNcG",
-      "title": "博恩默認「Podcast月收百萬」 業配排到明年4月：很舒服 - ETtoday星光雲| ETtoday新聞雲",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE56N3dJczhzVld5RUc1eVE2VzVmYjNCTHFPaFg2WnJpcERJZ2lSOTJQOW04TzRfWklIcDZKbC14WjFXUngtamxvNExNSHJ3QdIBTEFVX3lxTFBoTXREWVBqM0liYTcyTW1aX3VvY0tsOEQ5cmZZT2Q2OEtaY08xSVpHazN1N0tRazdicEhVX05iMkhIVjB5eGJYUjUxTnQ?oc=5",
+      "id": "discovery-5LiW5paw5qCh5Y-L5o",
+      "title": "世新校友揚威第61屆廣播金鐘獎 橫跨少年、社會關懷與Podcast多元領域 - Yahoo新聞",
+      "link": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNSTdiSXdqaEIxZTdrQV9PNGFFTlBHRVRoSndINnVMNGZQYzZuOGs2SDBmY3dCQXZ0TTFyUlRsUW9lTmwxMGUtVXRlZEhzZkxhaXU1S0RDWVUtUzJVdkNsVjdXNlgzMk1IQ0dpM0laREdCcF9YaldCQTVwblkzcHhXN3dXa0VteUdpbFBhc1poQTg3S0RQd1RwX3VFTWNjaldGa1gzb0p5RjdXZWpxdDZuTFFCdlY5MGRNQU5Wb05HRk9UeDBjZXptV0s5eXBqdnZpbzZwTGdYRDQ4UDYwSzA2WE1hUS1QYmNaQzJNSnFYaGczVmJaazlOM3BwNXUyUVJBM0NDVndRcGZCdVBCeWhoQTNyX2V6VFoxMjk0V1ZHRVZCNDNGOTFaLXhhaGI4NFFuaTJXeGZTOUVIX1JyZFlZMDduTVlnaVNlZnlCTjZOUEFrUWhQRDFvMzk2Vy00cFE4eE9CdkNEUHZNRW1MemNfT09QLUZ5V3ZlU1pJTTFXanRET3JiLWJPWW5zMUdMczhHc3VJNG5WRFJvQQ?oc=5",
       "publishedAt": "2026-10-18",
+      "matchedQuery": "播客 獎 台灣",
+      "status": "review_needed",
+      "note": null,
+      "officialUrl": null
+    },
+    {
+      "id": "discovery-6YeR6ZCYNjHljZrmga",
+      "title": "金鐘61／博恩《博音》奪Podcast生活風格獎 放話訪到黃仁勳就收山 - Yahoo新聞",
+      "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxOS25SbDMza1FSQTFDS1RNLVpIMGVmQlhOX19Ma2s2VDl5bXVDc05fMlBqWXg2TnE5VzFTMEhONTNHOTZWb0h3WHM3TG1aSXloajRQR3VXTkdHWmU5bUVBaUR4Y1dZaEV0Sk16aWRmVHk5ckFxYnZ3QUVKcF9aU2Q0TTVoX19YS2lOdGJ2dDZnelpfR29ZWnB2MU55RWYwT05YUUJjZkFqOUdnemlPV3ZMbi1nTWF2S2RCX1h2OVdCajNMZU1pOFloQkY0NnBmSHgzeTNra2RDS0hlVDlnRlRHaEpNVy1xSHBfVFBiWE9JOWg2bVEwb2lZYmdxV1R4TmdnNmlIRjJZRElubldYRnF1RGtvcFM4c0ZZSWRwOHEyWk9HQlVCaGlPM0JmRTlhaC1ucVZ3Q3FtNmw2RHlHYVJSekdlbVlMOWVzd0Vkd0R3Z0ROc0hhNHB2SXZsd0VpTUMyTmNpV0tYbUU4bU42?oc=5",
+      "publishedAt": "2026-10-17",
+      "matchedQuery": "Podcast 獎 台灣",
+      "status": "review_needed",
+      "note": null,
+      "officialUrl": null
+    },
+    {
+      "id": "discovery-6YeR6ZCYNjHljZrmga",
+      "title": "金鐘61／博恩《博音》奪Podcast生活風格獎放話訪到黃仁勳就收山| CTWANT - LINE TODAY",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSmFrX2RQRG9UNDA0bEYwVENkd3hZUXhSVmpOR3hpVWhlUjJVamtWb1pSaXZhUlBrVVphZGY1QzJBc0U5bnQ4aWoyejR0T0VqU2xGSnRBVklkVi1XNlh4TXlCZHNPTTFzUzlrdWpNSXB3RmRaRTBaLVh4VlFKTmZEQ1dYSQ?oc=5",
+      "publishedAt": "2026-10-17",
       "matchedQuery": "Podcast 獎 香港",
       "status": "review_needed",
       "note": null,
       "officialUrl": null
     },
     {
-      "id": "discovery-5pel5pel5L-C5aW95p",
-      "title": "「日日係好日」獲廣播金鐘播客藝術文化節目獎 (圖) - Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNZ2VnUWtiZDRKMi1ZNG83eEljX1Bmdk1DNnBDUjhNalNwNWxUQ2RiLS1vOVRDSE1tN29RUDJEckJhU2xuNGhLbk41bUdaaGlMTjNWSUNBdVdnWGVKdXowU2Y3cnNrSWduQ3h2S0d3cVJtUWw5MU9ncHctR1AxRlpQZHJZcE9hRm9nYXRPcGNXMmJxNjU5WTdsbE53a1BzdW4tXzZ1M1RDU3BZR0luTW90bEpjUFJlbmVhcVN0SENvLTBaY2Z2Nm5Rc1JPX0dWYTB2MXlVcWpnZFlwSW9uMTNQRXRLRUNwczM4R2FBa2FzLWExZGdOc01KSWlnUGl5M1NXRFFrUHIxTWh0RmZEOWhuZmd0NUNEeXY3aE5jSFNYZklZdVBUQkJGQk84Xy1ZOFg4cnJmMnJRczZkMEFtRzJtLWYybnhqQQ?oc=5",
-      "publishedAt": "2026-10-17",
+      "id": "discovery-6aas5YWL6aas6b6N5Z",
+      "title": "馬克·馬龍告別播客WTF，脫口秀演員轉身擔綱電影主角 - Martin Cid Magazine",
+      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOYkI2ZmZVc2stZ2xYTEhraEhNakNTekl4ZnB5NVhqX2tFNnVhOWNNYnZEa3lNcnd5SC02eUNad1c4dU42Ti1TTlM4ZW1wTmw4NkV5bXBpNnBRazdnM0gwekota1ZVdVA1d1h1TEs4N3N2b0pHVUN2YjFZcXZsMzBpR1ctdHFrNnBDRVVkX2NFbjlaU1dwc0Z1NWJqRVZDWXhrT0FSb2g0elVNX2EwUUJsZDJhRm9SNno0UEIyRlRlanE2c0NkUkVwVFpVSG5lZk5NbVlmOXViZ2dQYnVWZ0QxSVpGQ0JYczBmU05XOUFwLWhOc1BIbk8wRUx2VmVFcGF2ak9BNi1haEpaSmVOT01zN1FUblhqMzRJNWtN?oc=5",
+      "publishedAt": "2026-10-12",
       "matchedQuery": "中文播客 獎",
       "status": "review_needed",
       "note": null,
@@ -84,20 +109,20 @@
       "officialUrl": null
     },
     {
-      "id": "discovery-5aWz5pif6JaU6JaUcG",
-      "title": "女星薔薔 Podcast 公開身世：生父砸 200 萬處理戶口登記 - moonvoke.com",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xSTBCYjJHNVFmdkxXc3hmWnlzY19kTGdXWHdnVTdVVEpfZEdIdkdqLTA3V19Hd1c4dW8waHAyNjNkZVhoeFFjU2UySFI1ZUFXdHpMeF96dU1Nczg?oc=5",
-      "publishedAt": "2026-10-05",
-      "matchedQuery": "Podcast 獎 香港",
+      "id": "discovery-5q2j6IGy6KiKMjAyNn",
+      "title": "【正聲訊】2026 Podcast YeAr播客年會 Let’s party 播客派對即日起開放報名 聲音產業最新資訊 AI協作IP管理 創作舞台等你一起大聲說！ - 正聲廣播電台 想經營自媒體卻不知從何開始嗎？想成為當紅播客主持人 (Podcaster) 節目如何再升級？正聲廣播《2023 Podcast - 正聲廣播電台",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5SYldZR0dyOGJRSGlyc3dhZ1lDSGRGZ2tEX1dJQzh4Y1k1YXlXSTRwdnlIenBZUDVmZTEzLVpOVjVNZXdT?oc=5",
+      "publishedAt": "2026-08-19",
+      "matchedQuery": "Podcast 報名 台灣",
       "status": "review_needed",
       "note": null,
       "officialUrl": null
     },
     {
-      "id": "discovery-5q2j6IGy6KiKMjAyNn",
-      "title": "【正聲訊】2026 Podcast YeAr播客年會 Let’s party 播客派對即日起開放報名 聲音產業最新資訊 AI協作IP管理 創作舞台等你一起大聲說！ - 正聲廣播電台 想經營自媒體卻不知從何開始嗎？想成為當紅播客主持人 (Podcaster) 節目如何再升級？正聲廣播《2023 Podcast - 正聲廣播電台",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5SYldZR0dyOGJRSGlyc3dhZ1lDSGRGZ2tEX1dJQzh4Y1k1YXlXSTRwdnlIenBZUDVmZTEzLVpOVjVNZXdT?oc=5",
-      "publishedAt": "2026-08-19",
+      "id": "discovery-5qGD5biC5ZyW6Zuy56",
+      "title": "桃市圖《雲端亮點調頻室》8月起開播 Podcast、YouTube雙線串連閱讀、情緒與親子關係 - 兩岸好報",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xSnM3MGZ5WWcwYkdycl9FTk1rYVdhNGZMQUVVckNpRkpwN2ZKaXVtLU4wS0U4WmtGbXl6cjQ2Q3hNRDR4TFc5WWxGeTQwSllD?oc=5",
+      "publishedAt": "2026-08-05",
       "matchedQuery": "Podcast 報名 台灣",
       "status": "review_needed",
       "note": null,
@@ -124,21 +149,21 @@
       "officialUrl": null
     },
     {
-      "id": "discovery-c2JzY2FudG9uZXNl5b",
-      "title": "SBS Cantonese 廣東話節目. . 港產片《再見UFO》在今年金像獎奪得5個奬項，導演梁栢堅贏得「最佳導演」。電影在澳洲公映之際，梁栢堅接受SBS廣東話訪問，分享為何這些掌聲對他是得來不易。 全文: https://www.sbs.com.au/language/chinese/zh-hant/podcast-episo - Facebook",
-      "link": "https://news.google.com/rss/articles/CBMixgdBVV95cUxNb05Eem1fblpqbWQxbGFHbVpiZmtOZm15Ml9uaXowRzBQaEh6MG5NYkVRcFhoUEtFUkh1eXN6c1lDSnVfckdQTmFFalpmRGJMeG5SVm8yUTRObWh0Y3kzMEczUTlmQXR4RVdkcUNHdEg5SkZRUTRYclZDbXM4ZEhCX1REaUk0RlFFZFhrTU9RODh6SnZzTEp5anNHb3hOc1NzUWNRaHpxLXpCWURCQ2Nya0h0SVVfU2EzNW5SbnRVN0p2OHlCQmE5bkQ0QjdXdEdiRGY0ejhjMjAzcTNCSjFLREFlODZKUTFNU01yTFZMZDlfd1Ryb0RrcnJPUE9rU1U1OWd1S2xwM2d1aEJJX0NHQTczVzZyUFg0enk2NzAzLXRMd04zOWZONFBUa09OMkxMVnJPNnRja0dCVlVJNERTcHlXS2hSMjJYajRraVM0T1A2em9kbnREdHAtRVVuU1hvb0cyOHJMSUxXNUZ3MTIyemc2a2s5bmYtR1NMc1FiTFpSMUZscGVEdHl3UkFnR1UxeTY2Nm94Q3JMTEYyeTJEclVMWUJ2anJ5dWJTRHNLcjQzNGY3M3VqbExvRzY5TE9ETDd3ZDNyNlZHUXAyc2xDVWRLRDFucEF5Wk4xTHpWZXJ1OVo4ejI3WDAyREE4RVNZQnJiY3Zod1kyYm92X0h1Y3RyZHc4Ulc2T29DOXNqRHZFcUFlVDZCNFowT1dYa2Fwd3lzVjlRWmpWZFdNTUMtSUNpaWZFQU9WaXJSLWpBTjhPQVBfYUxxZlBMdEx2Und3cFlGWkZkcFUydVpFOHB1ei1oVGU0aXdwZW81elMtcUhjUTdwNC1vTFB2RlEyYlBqWTl0X2NBQ2JoZlNkWl9BT3VKb2h0TENVaGJOTV9IVnFKcDkxbXpOZ2xHdlpjaFE2ekdENXNWUDMydXc4RklZYmQyeUlkdUxIM1daaFNwU3FUSnF2eklEWjlSUUNaYmpXSnlidTlVaV8taHJNZ0RWZ3BPcm9NSklMQmo3UHEwMmN6QkZpQUpoUFJWaWJHQ2FyZGxVUEdpVVRRbEFjcFdBNWtGZmQyX0VtMHEyeW1YN3lLU3hWRTZvMjAtOVBEOTA2ZDI1eHI1YmRaOW1FVDAtOEhsamFpdzhadWstWmlLbTFVSU5acm1oX0tnOHByamtVbVVGbmhud3FoRDF5emhQMjJmOXdiVWJJck1aVTVFMktxOW1LYU8tLUxFOGRQWUZBX256NnhIa1NQMnBDMGJZcUVONVlRNUpYYjJ3Q3Vzem04cGEtbGc?oc=5",
-      "publishedAt": "2026-05-26",
-      "matchedQuery": "播客 獎 香港",
+      "id": "discovery-6buD5LuB5Yuz5ZKM57",
+      "title": "黃仁勳和美國492萬粉絲播客大啖芒果冰 Lex Fridman：他在台灣被當作搖滾巨星 - Yahoo新聞",
+      "link": "https://news.google.com/rss/articles/CBMirANBVV95cUxNUXhURGdGcFNLbDFBaHNXa3Q3WkNBUEVoMkFib21CS3V6TmtLYjktWGhycXdtZnI5SW8welllQXViSGlqTTR1RDRYaUlQcEZhNFZUMlg5RHd6NGJ3MkdZTkpubWRvRGdRWWVVdW9hUVhvTUMwTDVIT0Q4eHhMNHRaWDNQSGJZNEhqeXQ0a3RpUGNjRWdHUm1WV2JXNDFsQVBnb1prU19KdTl0aGM2eWI0cWRMTV8wU1Q1WjM5eko2aThkRG5JbzJFTkpHOU1Pcjg4dXZWQTBRd2ZGNWVQUUh4WHpmZ3Y1TGxIVEVKMXp2M1ZXYkxvTHZGWlJ3TERodGw0UW90b1J0R2NLMXEzSWgyRW9ORFRzbUthLXBsSjkzNFQxUGh2SVZFZVpOc3hzenBwTGRxYjBsZ015NzJ1cXpld0p3THNEbTBwZGdBTkQxQUJCaTRGcjU5NkFiZXpjdHd4eFdqc2xsTERrR25Id0MzQi02Z1BocXRXVkc4SDlWNlRsQjNzNHJETUQ3WmZuaUZ5cnFZb0pNdHFpTVpQWExlRFp2bXpiREw5UTNZNw?oc=5",
+      "publishedAt": "2026-06-02",
+      "matchedQuery": "播客 獎 台灣",
       "status": "review_needed",
       "note": null,
       "officialUrl": null
     },
     {
-      "id": "discovery-cG9kY2FzdOS4jeWPqu",
-      "title": "Podcast不只用聽的！桃園推「小桃家幸福+」實體座談報名開跑- 生活 - 自由時報",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoc2dFcExyaG9VaDRqUUd3b1JVMTdFT2ZvYWlQOVRUOUtfNjctWWFkZk53Rlc5Q3VXOFJTRVFFQ0ZiQXpfQkNpbUg2dkxKUnNFWlRrekw1WDJsRURQV29uM1FkZk8?oc=5",
-      "publishedAt": "2026-05-05",
-      "matchedQuery": "Podcast 報名 台灣",
+      "id": "discovery-c2JzY2FudG9uZXNl5b",
+      "title": "SBS Cantonese 廣東話節目. . 港產片《再見UFO》在今年金像獎奪得5個奬項，導演梁栢堅贏得「最佳導演」。電影在澳洲公映之際，梁栢堅接受SBS廣東話訪問，分享為何這些掌聲對他是得來不易。 全文: https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/ciao-ufo-hits-australian-cinemas-after-seven-years-director-urges-migrants-to-remember-their-roots/i9rl3twaw #光影會客室 #香港電影 #梁栢堅 #再見UFO - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMixgdBVV95cUxNb05Eem1fblpqbWQxbGFHbVpiZmtOZm15Ml9uaXowRzBQaEh6MG5NYkVRcFhoUEtFUkh1eXN6c1lDSnVfckdQTmFFalpmRGJMeG5SVm8yUTRObWh0Y3kzMEczUTlmQXR4RVdkcUNHdEg5SkZRUTRYclZDbXM4ZEhCX1REaUk0RlFFZFhrTU9RODh6SnZzTEp5anNHb3hOc1NzUWNRaHpxLXpCWURCQ2Nya0h0SVVfU2EzNW5SbnRVN0p2OHlCQmE5bkQ0QjdXdEdiRGY0ejhjMjAzcTNCSjFLREFlODZKUTFNU01yTFZMZDlfd1Ryb0RrcnJPUE9rU1U1OWd1S2xwM2d1aEJJX0NHQTczVzZyUFg0enk2NzAzLXRMd04zOWZONFBUa09OMkxMVnJPNnRja0dCVlVJNERTcHlXS2hSMjJYajRraVM0T1A2em9kbnREdHAtRVVuU1hvb0cyOHJMSUxXNUZ3MTIyemc2a2s5bmYtR1NMc1FiTFpSMUZscGVEdHl3UkFnR1UxeTY2Nm94Q3JMTEYyeTJEclVMWUJ2anJ5dWJTRHNLcjQzNGY3M3VqbExvRzY5TE9ETDd3ZDNyNlZHUXAyc2xDVWRLRDFucEF5Wk4xTHpWZXJ1OVo4ejI3WDAyREE4RVNZQnJiY3Zod1kyYm92X0h1Y3RyZHc4Ulc2T29DOXNqRHZFcUFlVDZCNFowT1dYa2Fwd3lzVjlRWmpWZFdNTUMtSUNpaWZFQU9WaXJSLWpBTjhPQVBfYUxxZlBMdEx2Und3cFlGWkZkcFUydVpFOHB1ei1oVGU0aXdwZW81elMtcUhjUTdwNC1vTFB2RlEyYlBqWTl0X2NBQ2JoZlNkWl9BT3VKb2h0TENVaGJOTV9IVnFKcDkxbXpOZ2xHdlpjaFE2ekdENXNWUDMydXc4RklZYmQyeUlkdUxIM1daaFNwU3FUSnF2eklEWjlSUUNaYmpXSnlidTlVaV8taHJNZ0RWZ3BPcm9NSklMQmo3UHEwMmN6QkZpQUpoUFJWaWJHQ2FyZGxVUEdpVVRRbEFjcFdBNWtGZmQyX0VtMHEyeW1YN3lLU3hWRTZvMjAtOVBEOTA2ZDI1eHI1YmRaOW1FVDAtOEhsamFpdzhadWstWmlLbTFVSU5acm1oX0tnOHByamtVbVVGbmhud3FoRDF5emhQMjJmOXdiVWJJck1aVTVFMktxOW1LYU8tLUxFOGRQWUZBX256NnhIa1NQMnBDMGJZcUVONVlRNUpYYjJ3Q3Vzem04cGEtbGc?oc=5",
+      "publishedAt": "2026-05-26",
+      "matchedQuery": "播客 獎 香港",
       "status": "review_needed",
       "note": null,
       "officialUrl": null
@@ -155,20 +180,30 @@
     },
     {
       "id": "discovery-56ys5LqU5bGG5a6i6I",
-      "title": "第五屆「客聲獎」開跑 廣播、Podcast即起徵件 增設最佳新人獎 鼓勵各界用Podcast講客 | 信傳媒 - LINE TODAY",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ORlNfTDEtSFhjZklpUGdoRXZPbE9TeFBvT0Y5TS0xTXI5a1NhSzRLNmxGa3E4VXpuWmdTbjlYdDFNSGxoa1VNWnFlNG5EVGdQWjZnQV9R?oc=5",
+      "title": "第五屆「客聲獎」開跑 廣播、Podcast即起徵件 增設最佳新人獎 鼓勵各界用Podcast講客 - 信傳媒",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kQTJWLUVxX0lQOHZWS0VXbEVkelVDVHRqMWxtRmxydjc5blgxbEgtcV9Mc1FQTFVWNjZ5bzI4NWtIYkowbzZPRW1JSjR0eWM3eUVRR09oUWU3UQ?oc=5",
       "publishedAt": "2026-04-10",
-      "matchedQuery": "Podcast 徵件 台灣",
+      "matchedQuery": "Podcast 獎 香港",
       "status": "review_needed",
       "note": null,
       "officialUrl": null
     },
     {
-      "id": "discovery-56ys5LqU5bGG5a6i6I",
-      "title": "第五屆「客聲獎」開跑 廣播、Podcast即起徵件 增設最佳新人獎 鼓勵各界用Podcast講客 - 信傳媒",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kQTJWLUVxX0lQOHZWS0VXbEVkelVDVHRqMWxtRmxydjc5blgxbEgtcV9Mc1FQTFVWNjZ5bzI4NWtIYkowbzZPRW1JSjR0eWM3eUVRR09oUWU3UQ?oc=5",
-      "publishedAt": "2026-04-10",
-      "matchedQuery": "Podcast 獎 香港",
+      "id": "discovery-c291bmRvbueZvOW4g-",
+      "title": "SoundOn發布年度聲音經濟報告 Podcast 躍升新主流媒體 收聽量突破10億次 | 觀傳媒 - LINE TODAY",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aMVZ2U1NhbGpnd1czMWFuZUFqWEtUd1lIMV9GVzNaY0o0XzNXalVfeVlZaTdZeWhVaS1VVVRoMFZVVmFzaXNtVjhCNXJYcElISGdVTm9n?oc=5",
+      "publishedAt": "2026-03-25",
+      "matchedQuery": "播客 獎 台灣",
+      "status": "review_needed",
+      "note": null,
+      "officialUrl": null
+    },
+    {
+      "id": "discovery-c291bmRvbueZvOW4g-",
+      "title": "SoundOn發布年度聲音經濟報告 Podcast 躍升新主流媒體 收聽量突破10億次 - 獨家報導",
+      "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPMDFFaGNFOHhGbzctRXdaSmRTWnVjZ1RWMExreUFlZjREZVBDWkVCVENiQ2tFV0U5TmpSdUdlbEhVbWVDdFROQkNDUE8xQmFIZ3hIdFZfOTdMSU8wUFhjR1VVX0V3MkRady1wemlCdmN2blVCZ3M2TGxHWndhTm5mMWFzcVp3a3FJSVRyem5falctN1JBUWVMcC1MQTlnLU5kN3cyQTdVVENOVVRJeldmdFBnOHFGdXBjQkdxNm5MdnNwc2F0WTEtaUdJNGRPS18tTzVnOGN5T1lBNmhOSlMyb21ETEZvcTZSc2sxUlU5WWl4Tk1YYmJlQzAtaWJycTFHVzgxU1Zfa08zTERPb3BXenpabXVmRkJqckdneG1CN1MzSUJhcmV1OEt6YTNSRHgxYnRka2dVTVI5SVd2QUo2blhvNENycVgzOEZ1NzZ1S0lPaDN0eEtSOEN4OA?oc=5",
+      "publishedAt": "2026-03-25",
+      "matchedQuery": "播客 獎 台灣",
       "status": "review_needed",
       "note": null,
       "officialUrl": null
@@ -204,41 +239,31 @@
       "officialUrl": null
     },
     {
-      "id": "discovery-5Lit6Zu76L6m5buj5p",
-      "title": "中電辦廣播比賽 逾百學生化身播客 以聲音導航綠色未來 - 香港01",
-      "link": "https://news.google.com/rss/articles/CBMimANBVV95cUxOeVdtMnhNTmZBWDdLcjBqOWIxSW83dHFnSUFrcVJpVlBQOFkySUV1MGYtUjdoT0lybHhDenM1LXJSXy1talgzZEEtREpfSm9kNzM4bVVEaEdiMmIteVQ0U3psR0xjZWVrazBOVlp0YXNyZnYyZnB0S01taEJrclVvZWFoZGloWGY4Wi1ORDRyRHg3aEhVM1hhMnpaUlJQUDBuc3BhNk9MXzF6NWxybzZ0cGZwVnNCeC1VQU5LUWJrOXNWZ2Z2OGNRODJNRy1CMlJZNlNOQkZ3aFBjeHAzd1NEb0dPMmlaZ3dJeEhFcHA3bjl0UElyWkFHTDFIYU1VdWZtdHBRUGtDNnptYkNCT3NOYzV4SWtkSloyOFdhX2M0cUkybG1QMkxHNEhPREs5MlJ2dzFWOUNmM0VQVmVZVlMySGtuX3NLalRwcGdWNk9HZWhmQXQ0MEMtdVFyYjRlMWFJazZlM2JUWGswTF9vSy16a3pxaWVLZnd2ajZxeHZILUlodDVTTE1OQnFPcWFpanJ0VFM1Qzc0VEU?oc=5",
-      "publishedAt": "2026-01-30",
-      "matchedQuery": "播客 獎 香港",
-      "status": "review_needed",
-      "note": null,
-      "officialUrl": null
-    },
-    {
-      "id": "discovery-Zmlyc3RvcnnnmbzluI",
-      "title": "Firstory 發布 2026 Podcast 趨勢報告：「液態內容」時代來臨，AI 與影音化重塑聲音生態系 - Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxNRGJuWmVTc0JoczVtZ3cxYlJWLVFFTzZ2bnc1OUM4RUVkNzVxRHVjd1M1cS1QVlpiZzNrRzhQaTJwcGY1UDdWOTVtVU9jd2p5b1c2LWhQUFR1aHE1QXNBZTdSX3FzLThPcF92dzRlVHJlUzdTR0tqREdlZ3hIN0ZqVGNuWTcyVWhfU0N0Q2hJazdtYkxaQ1VrU3M3czZKVWZQdFBpVHFWaVltTlBvYUdHVjVrVGJId3lqbGRhM0UzS1doZlpmWFRpUlJnQnVQd29Kd3FMUXNzOC1iVFVYWDFwcFZNZVEzXzNHX2k0TEtuVWY2aGdSQmgzaGwwU3pNSHBGdE9KZFlTSW56VjZEWnB1M1dIdnFhQXJOcjdmRWt6UWFvbHZLd01aT05GSFpscXVwazZJbUQ3QnNWZzd1Z3lTUHNqeGpocm1zM1hSdDN3VWFlek9fZG8xY25ZWDE0bE5UZm1UMmQ0SFA2LUNhTTF3WVJqZ1piRERmTlpudHpVLVZCRTdvLVQ2SXk3VlNfcnl4R2JRUUQ5bGE0a0pINFdoaF9fQTVvaXF2emxhdXgzWDFYQm9iMFBKVEhmb2NfNHU4Y05PN0VlR1FOTWhId2NCTFJB?oc=5",
-      "publishedAt": "2026-01-27",
-      "matchedQuery": "Podcast 獎 香港",
-      "status": "review_needed",
-      "note": null,
-      "officialUrl": null
-    },
-    {
-      "id": "discovery-5aW26Iy25aa56aaW6Z",
-      "title": "奶茶妹首開Podcast大翻車！章澤天訪劉嘉玲「只會接說對」網酸爆 - ETtoday星光雲| ETtoday新聞雲",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9rNmZ3VWZ6MHhUSHZEZHRoX0ZQbkF4OWYwQTd2YVFEb1h2dzAzYkl6R3BjRExxNUktWWVxTGtITXp6M1ZXVExDNFRnZ1FiUdIBTEFVX3lxTE1YNGJjRHBjcFd0RFppUlJoczBWaW44cWhHZm1DWXVaS0JNTXE3OGxoN3I3U05INkRSbkFUeDZoaXVzTy1zZmlVTUxvYWg?oc=5",
-      "publishedAt": "2026-01-15",
-      "matchedQuery": "Podcast 獎 香港",
-      "status": "review_needed",
-      "note": null,
-      "officialUrl": null
-    },
-    {
       "id": "discovery-5Y2D5YSE5bCR5aW25o",
       "title": "千億少奶拒當花瓶！章澤天進軍Podcast 合體劉嘉玲收聽破萬 - TVBS新聞",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NRDZvQ3BLUVhZZXFOTDZ2WnNmM0p6ZkRnSmh2V01neWlpZXlHY0JjcVJXS3had0FnazNlVzVmamZIamVaRk4xUnZDUGhLbVZPY0VKRTJfN0M5UQ?oc=5",
       "publishedAt": "2026-01-14",
       "matchedQuery": "Podcast 獎 香港",
+      "status": "review_needed",
+      "note": null,
+      "officialUrl": null
+    },
+    {
+      "id": "discovery-5oy66YGO54OP6b6N6J",
+      "title": "挺過烏龍藥檢，台灣鯛王子靠AI養魚翻轉養殖產業，專訪口湖漁類生產合作社總經理王益豐｜微笑款款聽Podcast Ep.170 - 微笑台灣",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uTGpqdzhwTW9KMm9WUk9WQjA1aTJwX0ZjQ1p2aGRqU2YxVFRrdXEzWWdIZ1FjVGhIdmRTMmdtRDRTcWdjTUt6eF9FaHRWeUYwTldwYw?oc=5",
+      "publishedAt": "2026-01-13",
+      "matchedQuery": "播客 獎 台灣",
+      "status": "review_needed",
+      "note": null,
+      "officialUrl": null
+    },
+    {
+      "id": "discovery-5bm05bqm5pyA5L2zcG",
+      "title": "年度最佳Podcast節目會頒給誰？2026播客最新趨勢 - 天下雜誌",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9LclJCa0dTQXVUX3JEeFAxaDlmQTlDTS1KNGkweDBkNWF1amZEZURaTmRfQ0IxdndsTzFWNl8wc2ZvXzBHT0R4OFdUZ3VhUQ?oc=5",
+      "publishedAt": "2025-12-04",
+      "matchedQuery": "Podcast 獎 台灣",
       "status": "review_needed",
       "note": null,
       "officialUrl": null
@@ -254,21 +279,31 @@
       "officialUrl": null
     },
     {
-      "id": "discovery-5bm05bqm5pyA5L2zcG",
-      "title": "年度最佳Podcast節目會頒給誰？2026播客最新趨勢 - 天下雜誌",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9LclJCa0dTQXVUX3JEeFAxaDlmQTlDTS1KNGkweDBkNWF1amZEZURaTmRfQ0IxdndsTzFWNl8wc2ZvXzBHT0R4OFdUZ3VhUQ?oc=5",
-      "publishedAt": "2025-12-04",
-      "matchedQuery": "中文播客 獎",
-      "status": "review_needed",
-      "note": null,
-      "officialUrl": null
-    },
-    {
       "id": "discovery-cG9kY2FzdOWwiOioqu",
       "title": "【Podcast】專訪《大風之島》導演和樂生青年：哭著走進樂生，笑著走出來──院民的生命力給她們力量和勇氣 - 報導者The Reporter",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvSjVPdjA4bWRCT3J0MC0zMTlYNzlaVlQzZXZGUlZhNXdVTjJ1LUhpYnUzSkRpVGM2S2Q5THVYRGxDbVVHRVhGRUhqdTZ5Y1V3bkJxSzFiUGZEQnM?oc=5",
       "publishedAt": "2025-11-12",
       "matchedQuery": "Podcast 獎 台灣",
+      "status": "review_needed",
+      "note": null,
+      "officialUrl": null
+    },
+    {
+      "id": "discovery-56u557ij5bqc5pSc5o",
+      "title": "竹縣府攜手 Firstory 推出Podcast 以聲音開啟青年公共對話 - 台灣好報",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10RmlTSExEZEpXWEdRR1RnSTlfcXdUVXd4aVVKRHRseEJldFFXVmRKVjVncjhacHRndVowU3FGUlk5Smx1OGRpbE82MVRCVGZWdUpN?oc=5",
+      "publishedAt": "2025-10-31",
+      "matchedQuery": "Podcast 徵件 台灣",
+      "status": "review_needed",
+      "note": null,
+      "officialUrl": null
+    },
+    {
+      "id": "discovery-56u557ij5bqc5pSc5o",
+      "title": "竹縣府攜手 Firstory 推出Podcast 以聲音開啟青年公共對話 - 蕃新聞",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9wS0dvQWVJdE16dGZ5ZjRiZlpISjhkcm1SbXQ1Zk5kNE1TNDBWcEpYTVU2NERUMzdLd1dxcW1SYldidXVjbnBiNzdQSDZ4N3psMGc?oc=5",
+      "publishedAt": "2025-10-31",
+      "matchedQuery": "Podcast 徵件 台灣",
       "status": "review_needed",
       "note": null,
       "officialUrl": null
@@ -288,7 +323,7 @@
       "title": "廣播金鐘60 一起說故事獲播客兒童節目獎 (圖) - Yahoo新聞",
       "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNWmJIN3c5c3ZFZmV1SndMc1JHTjJVRlpjN1pPLWRINW5jQnZsQ3N4eUs3WUNjalB4UFZRb2o1TUVVSzVCRFdaX3JpYUZfSmhBNEktSDBnRjY0ZE9udnRrcU5Rc095cVR0ODk1dTI1SVp2SFNJM2ZvemJqZ0kycm5wRVRWV2tGeGI1WUREWXpNQk0zYVo4dTdNbEFuS1dVU0YxaFp0b1VSQmw2emNlOUo2RGZMLU9scUdGaEswZGVJNGc4WFE3NVJpaXJlZ3RjVnB2M1lOWDUzV1BCRktLc1dFV3pUR3A3NXp4RWdQbnJWLVlPYVF5OGMyUXpsTm0tanA5dHQ3QlJESG1jelM5UXpxNGwwZ0tPdTFMZEpMbldmTHJsaW5H?oc=5",
       "publishedAt": "2025-10-11",
-      "matchedQuery": "中文播客 獎",
+      "matchedQuery": "Podcast 獎 台灣",
       "status": "review_needed",
       "note": null,
       "officialUrl": null
@@ -298,7 +333,7 @@
       "title": "廣播金鐘60 週報時光機獲播客少年節目獎 (圖) - Yahoo新聞",
       "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOdWlJRG9sbkg1U3hXZG8zcmdOZ1lwQTJEcFMyVFRpZTlxN1dyYk42aG9Td0M3N1ZjdTJ1SV9MR01tNDJNNFlKWl9iT1VVcWhxYjJjUVJ3QUxTOTdZUGVrTzQxN21JQ2MtbzVfczJuaU10SnFEeUNSQVJxOWxfM3JKb2ZEemE0NkpnS2NKdzc2anhRVVRrVmFXNFdUcC1FbkhsZXdMNGVTWEFfZF80T2FCNkRLNU9zNFNVLVI4V3hDcTcxdFJkNjRndDNVcTBYVm9hQjlGMkpGRERkeU01dmdhdlBJYkZtdS1yWVhOQjRJOW4zX0J5ODZ6REs1YVgyZng3dkFaR2t0N21GUFJic1RQXzdxWnlVNG83Z1FMMElESE91aEpvWGJ0S1lXSU9FTURS?oc=5",
       "publishedAt": "2025-10-11",
-      "matchedQuery": "中文播客 獎",
+      "matchedQuery": "播客 獎 台灣",
       "status": "review_needed",
       "note": null,
       "officialUrl": null
@@ -309,16 +344,6 @@
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObTV3WUstYWFTUnZQb3RiaUExTmhnTW9RLUhGbnNSa2ptc25OY0JrM3NyTkpVTVd5N3Zpb1ZpOTE4TmRoaWV5LWJlemZvOW5sT3ZyRzV0TWlHeWdFVnFFVVNMWDJqQXRfTW9xYm1HQlo2YVB1QWJqQ3RfV01XOGRWRDRXTHF1MkxDVXpDN3M0a1JyeTZmSlVWRnZkYjhET3hXUzMzZlI4R1BKYnBlZU1qS1dLSW1SMGFOeDZnMldsTi1aTU0yNlZ3R3lVaw?oc=5",
       "publishedAt": "2025-10-02",
       "matchedQuery": "Podcast 獎 香港",
-      "status": "review_needed",
-      "note": null,
-      "officialUrl": null
-    },
-    {
-      "id": "discovery-cG9kY2FzdOmCo-eJh-",
-      "title": "【Podcast】那片片雪花，是墜下的人⋯⋯「李老師不是你老師」揭官媒看不到的畫面：中國人是公民不是奴才 - 報導者The Reporter",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sdW5fYTZuaXoyUGdlX2x6U2dBNWhkR01OWFJxdUVMLXY2bTJkdWI2b2hpQnZ1dXZDV2Fad0VEMEp1T0JCRlVnUjY4MFJaQlBNd0ZNaFhkUEVRNEU?oc=5",
-      "publishedAt": "2025-10-02",
-      "matchedQuery": "播客 獎 香港",
       "status": "review_needed",
       "note": null,
       "officialUrl": null
@@ -344,10 +369,10 @@
       "officialUrl": null
     },
     {
-      "id": "discovery-5o-Q6aaZ5riv6KiA6K",
-      "title": "提香港言論自由與黎智英 梁文道播客遭中國全面封殺 - Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxNR0ZZSTlocXpXX2JpdDVyYm5PWElzWXVVelRkZmo0bUZlTERMdUlCU2xyRjk4MFZGeTVVa1VZU3Q5YWZ5OU5KZFprX1dHWmpNQmk3Y3hEaHBONzlTay1LOERjXzZpNmdTTU5DcDI1aWx5T19uWkJUWXpNcm4ta195Y0x6ai1FSXVuVUw1SHVWalk3SFB4ZEpMb0xJY2VGOXN0dVJGT2lxdU1NUkxnWWVVNGZKbTdRblJ3ZnJQNFVRV1EyZ1ZzaDVYZXB1c19VWmJHZEZnZHlQVjEzOVdqSVFKQ3RWZEVVRC1MNkoyUndkV2xERE1sOWotdm1zMk11SnotZnpRS1UtMklmek1tRHRRZUtkSWJ4dTVQZXNSeXNOZlN2SnYyaXhETHVuOWpKVUlTNUp1MVlBdG4tRkVsZV9NRGFDMEFBLUppbV9GZWxpa2Nob2Q0TDA4T1JBUFowZWFjMHBiVnAzaWs?oc=5",
-      "publishedAt": "2025-08-21",
+      "id": "discovery-5qKB5paH6YGT5YWn5Z",
+      "title": "梁文道內地播客《八分半》被指遭全面下架 多個社交媒體帳號被封 - 香港01",
+      "link": "https://news.google.com/rss/articles/CBMivgNBVV95cUxQQ2xaQWJDRUQzRkdVb0pzLTRtc0l1UERudy1xZ1JhU19CS0dScUxTNFltWi1RcWNwSC16ZHRKUkJ1YXQ2aXdfWHMxQkctRnFuOVAxaV9ucjFGVmFhcHVkdmY2eEtMYy1TZklzT3lzbzkydVppQnQ1RnF5MTVmRHhnLXB0LVhlOVZ3dGE1RUE0czBsWjAtaDFhT1VvOXFqbUVYT2tzVkRWZlZUMzgxdXo3d2dULTNJRkJZZUhRQXNyeER6U0xlOW5ES25EaEJTYWthc3dLdUVvWEZCeGZDQXJPRXFpa3l6dFdBUEVUNVJ1MV93ejdPS2JqV0hGYTNySFNyWmhSMGdZcmp0eXc0UkFESmpPZWNFTWl0NlVyVnpaQjFka21MNXFoaU92bWEycTNfOTNWemZvWC1wSmpWa282bjltUjEtcGV6M0hrcTdfdHY1WHVrNWc0M05XSERlVFZza1VKY1RGODA2Nml6TUx2Nk5kalpuYVhlZmkxVXZSOGRCTFBHLW5Dci1NQnZERmxkUHlIMENtVlBWcjBKbWx1YnRwOW5vQW9wRWluc2xIeEFYRExHTVpmRlVoanpHUQ?oc=5",
+      "publishedAt": "2025-08-22",
       "matchedQuery": "播客 獎 香港",
       "status": "review_needed",
       "note": null,
@@ -374,16 +399,6 @@
       "officialUrl": null
     },
     {
-      "id": "discovery-5aWz5a2Q5peF6YGK5p",
-      "title": "女子旅遊新風格！食尚玩家Podcast《女子，出走計畫》，峇里島療癒行、鶯歌捏陶，跟著「本質旅行」回歸減法生活 - 食尚玩家",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FdGxlR2xZaDF6dUF0LVdrZWlHc08wNTZ1QnJHZHF3Vlg3ckRpRnMxZ2pnYkdCbmd6b1J3WjJ1a0VaM2ExekxPNDM1a0p2UzV3bFJKdw?oc=5",
-      "publishedAt": "2025-07-31",
-      "matchedQuery": "Podcast 報名 台灣",
-      "status": "review_needed",
-      "note": null,
-      "officialUrl": null
-    },
-    {
       "id": "discovery-6aaZ5riv6ZaL5ZKq5Y",
       "title": "【香港】開咪即展場：廣東話藝術Podcast的逆襲- 20250725 - 明報 Our Lifestyle",
       "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOc0YyeXF3alF4NVFfREE2ZEhwNDJJcmtsMFZaM3lFTDZCM2xqbWJyV25zNXlmQmFqUk9OUy1DODB0NHBtNnhwQVZTM1c3S1lwSWR1MVFxVUVlTjF4YTNsVFpnUzYzS1oyaGpRS1piUXNNTzItZ2o1Zll5eGl4bzlmVjN1T2hSSlZaZEhKN2g0aXE2TzJMcU5FWWRuZjZQdUQzS09icXdMY29ZMUxiYVpUSXdodUIwVUNSNkJrelo1OVVCellDNUdsSDN4RlVCYTEzUHB4ZnRSbFM4MXlITVdiRkVna0lDWnZTS2JjZkhPV1VCdTFzaTRfQnR2QzdBOFFDa0NIcW02MUhOSWd2ZGJhQmVSbWtyUTFwWmxmekNYbEtjTmtYU1BZdFF6c1JFU2dMMVA1R09XWGN0MUlvLUFMeGFuTDRIN3ItN2h2TlhlOGxtWmNa?oc=5",
@@ -394,21 +409,21 @@
       "officialUrl": null
     },
     {
-      "id": "discovery-5q2j6IGy6KiKMjAyNX",
-      "title": "【正聲訊】2025 Podcast YeAr播客年會x優質聲音節目競賽8月開跑！ - 正聲廣播電台",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9fUnJkVEd0VHNaeUtRSEVzT3dmaDdxV01CS01lY0NaLUYzZEhBNkEzaVZlT3pjR0syN1R0VHpyQnlma0Zl?oc=5",
-      "publishedAt": "2025-06-25",
-      "matchedQuery": "Podcast 徵件 台灣",
-      "status": "review_needed",
-      "note": null,
-      "officialUrl": null
-    },
-    {
       "id": "discovery-5q2j6IGy6KiK5q2j6I",
       "title": "【正聲訊】正聲廣播2025 Podcast YeAr播客年會優質聲音節目競賽作品徵選活動辦法 - 正聲廣播電台",
       "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE85TTktWEU4YzJQYWZlT0pIWFJsRzUzS2lTQkh4M0gxemZYcVVDcnlvYXFfUHJLdmRJTFQ3MkhlWHU1NmRC?oc=5",
       "publishedAt": "2025-06-24",
       "matchedQuery": "Podcast 報名 台灣",
+      "status": "review_needed",
+      "note": null,
+      "officialUrl": null
+    },
+    {
+      "id": "discovery-5rOV55m956uZ6ZW357",
+      "title": "法白站長、網紅律師楊貴智 為何沒薪水也堅持做台灣第一個拿新聞獎的Podcast？ - 天下雜誌",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE14WmVBZFdPU001Vm5QcW5iR3I3SV82OC1CRUhiVURKUkIydGNxTUp0bGFuV0w0Y204aU5OYnBCbElGZG1mak82MElQMUszUQ?oc=5",
+      "publishedAt": "2025-06-23",
+      "matchedQuery": "Podcast 獎 台灣",
       "status": "review_needed",
       "note": null,
       "officialUrl": null
@@ -454,10 +469,30 @@
       "officialUrl": null
     },
     {
+      "id": "discovery-5ou_5LiL6YeR6ZCY5o",
+      "title": "拿下金鐘提名的Podcast製作公司，聲歷其境如何策劃每一集節目打中人心 - 數位時代",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB4V3JGY3ZRbmtxUjFTNDVkOWw3aVdnbGxoQ0N3LXN1Z3ozVklJOU9fdFBsdmp1X0owcjVUUVpjQl9hMC1McXN5NWY3Z2xiYU0zSV9PeHF5c2gyRkwtSTgzc21Obw?oc=5",
+      "publishedAt": "2025-03-26",
+      "matchedQuery": "播客 獎 台灣",
+      "status": "review_needed",
+      "note": null,
+      "officialUrl": null
+    },
+    {
       "id": "discovery-Z29vZ2xlZ2VtaW5p5o",
       "title": "Google Gemini推Canvas、能夠生成Podcast，如何使用？ - 遠見雜誌",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0zMVlmWl9MVUtWSFBMU3UxNE8xWm5HNWFrYkhDUUNQeTNzaUVhVzJSb0NNTTF4eUxEREFydUhtNmlaNUVUb25ZdFdOckN0Zw?oc=5",
       "publishedAt": "2025-03-19",
+      "matchedQuery": "Podcast 徵件 台灣",
+      "status": "review_needed",
+      "note": null,
+      "officialUrl": null
+    },
+    {
+      "id": "discovery-cG9kY2FzdOW7o-WRiu",
+      "title": "Podcast 廣告市場規模突破 22.8 億美元！關鍵數據與趨勢解析一次看 - 未來商務",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1RSUZaeFhTekVMNFFsazAyY1ByMnBOdE9jQmFXMTJ5RGRyZkRZdVNSbEF5UWYzcGVVdFctdElXZzlSZnkzQUVhcHBRYzUzYzNaaTFfag?oc=5",
+      "publishedAt": "2025-03-10",
       "matchedQuery": "Podcast 徵件 台灣",
       "status": "review_needed",
       "note": null,
@@ -474,21 +509,11 @@
       "officialUrl": null
     },
     {
-      "id": "discovery-57ay6Zqb5pm65oWndm",
-      "title": "網際智慧VoAI絕好聲創推出「一鍵生成台灣口音中文Podcast」 3分鐘快速生成- 產業 - 工商時報",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43NDhZSWt1OGtDZ0U2TFI2NDVzZlF2WVlOdDdRSnF4MFV5QWZmSW9KOWNERTdKUkNaaExBeUZsbXgwR2FwSWxaR2lPYkhfblMxMDU4SHJ4eEpQSTNqZlI4?oc=5",
-      "publishedAt": "2024-11-05",
-      "matchedQuery": "中文播客 獎",
-      "status": "review_needed",
-      "note": null,
-      "officialUrl": null
-    },
-    {
-      "id": "discovery-MjAyNOW7o-aSremHke",
-      "title": "2024第59屆廣播金鐘獎：首度增設Podcast獎項，唐綺陽擊敗博恩奪生活風格節目獎 - TNL The News Lens 關鍵評論網",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kQWhrcHd0WDNiZ2ZEWWZ4ejBTRkwxWnhSc2lZQ1NpRWNTZWJHMG9FcU8yV0VEUTZ2Ny1nUmpEWk1kc3UxdGZmWkt6azRQdmRRXzducA?oc=5",
-      "publishedAt": "2024-10-12",
-      "matchedQuery": "Podcast 獎 台灣",
+      "id": "discovery-5ZSQ57a66Zm95ZyT5a",
+      "title": "唐綺陽圓夢之作！MOJOIN改編Podcast打造星座擬人戀愛漫畫 - 立報傳媒",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1rZlIwbnZnM1ZQN3RhdUJ2Z0NTSVpNM19jejZUUDNzc3kzU0ZOaHViQkZaenB0NDJ2WXI5X3huZTFiZGp6R3djT1Jn?oc=5",
+      "publishedAt": "2024-12-26",
+      "matchedQuery": "播客 獎 台灣",
       "status": "review_needed",
       "note": null,
       "officialUrl": null
@@ -504,21 +529,21 @@
       "officialUrl": null
     },
     {
-      "id": "discovery-6YeR6ZCYNTnlnJ_mmJ",
-      "title": "金鐘59／土星回歸國師發威！唐綺陽奪廣播金鐘首座Podcast獎 - 噓！星聞",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SdUg5MUlkdzVSOU03ZTlWTTNnUFN3Q2RGQnJrRU9Obm03ekVfWXUzemItRmdsaTNNcjhJZXdrUUhHMDhtZUpHTTJCZ0ZLbWphWUJhRVlpTVRWd9IBX0FVX3lxTE4wdDZqN1BrZEV1eWdacmZyU0pETkQ2ME9TUUJvblc5a25PTkhTSE1aY1NqTm1lOEh6aGpiWEJESUMwWExJbUhrdUJMOG8zSFFfcV81dE0ySE9DWldkSmJn?oc=5",
-      "publishedAt": "2024-10-12",
-      "matchedQuery": "中文播客 獎",
-      "status": "review_needed",
-      "note": null,
-      "officialUrl": null
-    },
-    {
       "id": "discovery-56u55YyX5aSn5bir6K",
       "title": "竹北大師講堂推Podcast隨時線上收聽 10月講座報名中 - 自由藝文網",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9KZUxyNklGWkR5V2JVRFJpb3VTMUhSaVRpY2Y2X19FSWxpQWtnVWFBb1lZX3FPNDBRZ0Z6bWxmV2JucnlpdTJ2cDVSbklUNkota3ZJTmRkZEI2amJaQmhjSdIBZkFVX3lxTFBhVkdpQnZDYjBIZWt2YkxHbFRFUVVoUThRb3hzUDFULVQ0UG5NN2d2RVFzRDRTajdia2oxcVBodTBtSzB1VXRGVWZsVU4wakN5eVFQUGFKeEU0SGFtdnpqTUNpQlExdw?oc=5",
       "publishedAt": "2024-10-11",
       "matchedQuery": "Podcast 報名 台灣",
+      "status": "review_needed",
+      "note": null,
+      "officialUrl": null
+    },
+    {
+      "id": "discovery-Z29vZ2xl6Ieq5a2456",
+      "title": "Google自學神器！上傳資料到NotebookLM可一鍵生成「模擬podcast」，2步驟一次看 - 數位時代",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ibUtKZHBYYW95S0ZlNkphY1ZpcWJLeUJlZ3RMbjZ6VHc5U1l5dTA5MjZpdjJxeFVLMlM3dDhqMEU5aDYtcEJtbFJJNTlYMlVCcEtxNzhfa0RoWVRFVzk1ekFxbkhpbTQ3VnI5RkNxT1ZtYmRDZnRNcEdOdw?oc=5",
+      "publishedAt": "2024-09-16",
+      "matchedQuery": "Podcast 徵件 台灣",
       "status": "review_needed",
       "note": null,
       "officialUrl": null
@@ -554,21 +579,11 @@
       "officialUrl": null
     },
     {
-      "id": "discovery-ZGFpbHlwb2RjYXN06a",
-      "title": "【Daily Podcast】香港記協主席鄭嘉如被《華爾街日報》辭退事件／拜登確診、民主黨人民調 2/3 希望拜登退選 - 轉角國際udn Global",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrVXVySVB1ekpQSF9aU1QzMmVLeENSekUxRmVZa0g5Yk1fOHdNb0pyZFlUam1KZGRRa2NrVTh3TzEyUWVPdWxYME14bGZzQm9QWFZNR3I3MGVsdjRVQVdlODM4eXBId9IBa0FVX3lxTE11WFdJeHBNcGJIOGJmM1B5TDVyQzlWREhCbjFZUFotQTgtZmsyRDg5WlR0dFpjMGU4UFlpbmd4Q2JvZTFXV3lJUVloVW9jakR6M09wRDlqelNVXzVlb0VhbGEzeWlSdFVnblJj?oc=5",
-      "publishedAt": "2024-07-18",
-      "matchedQuery": "播客 獎 香港",
-      "status": "review_needed",
-      "note": null,
-      "officialUrl": null
-    },
-    {
-      "id": "discovery-5aSn5LiA5Lit5paH6K",
-      "title": "大一中文課寫Podcast腳本？東海文學院推AI互動術 - 遠見雜誌",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1XTV9BekZaeXhWMEpuMlJmQ1FNV1VvLTZwQk16M3RSMHEyem5tc1pYVTd5YWREUTd2Z3JhaUg1V2FjNjM5SkZGMm5CVUNzZw?oc=5",
-      "publishedAt": "2024-07-11",
-      "matchedQuery": "Podcast 徵件 台灣",
+      "id": "discovery-5L2O5oiQ5pys6auY56",
+      "title": "「低成本、高福利」走線歐洲真的更容易嗎？｜端聞 Podcast - 端傳媒Initium Media",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSkVYTS1aQUtfTUZNYVlTaHZtMS1UeF81OXBQLWVFS1NXUVQ5c04yYlFnZHVSTElEelZhQjlHVmJwTEZDeWs0M1U4YWRvaWRYS19ldEtxRDM5Y1BjSGZMTE1RcFhyUzQtNDlhVVVIalg3dmFLZ01id3dxVGd6WFRnczVoNDdYSVE?oc=5",
+      "publishedAt": "2024-08-16",
+      "matchedQuery": "SOPA Podcast",
       "status": "review_needed",
       "note": null,
       "officialUrl": null
@@ -584,20 +599,20 @@
       "officialUrl": null
     },
     {
-      "id": "discovery-cG9kY2FzdOe1gue0je",
-      "title": "Podcast終納入廣播金鐘 報名基本門檻須錄製13集 - 銘報即時新聞",
-      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPRk10eTNtOFp3NTBOZjkwY0FVMWp1VkgwQnF5eC1hZEg1VFRNUUQ3WTlZWmNYelhVQV9wTmlGSVRkZV92aVJZdWJHUktfVVFLOFI5SE5RbFBjM2lfUFgtdnlhZ2tURFZTMlFCR2docFpweHFBNS14UXliNWZibUFNWG9ZSGs1X2JQajl1VXkzc2JjXzlxbllPWGFnb1d5QndkUU00eWVKa2s0ak1hNk1NeGdJaDhiVkQ2UmtOcUhSQWVnd2FmSjdmRV9RRWJuQ0lxcDFqa1RSV3Zxc3dtUHZsV1VYbENKbVJ4aVNqYkZaVGFNcElid3dQcXJPZnEtY2MzNjNqYUFIQ1habDlvazZUamxBSWM0UQ?oc=5",
-      "publishedAt": "2024-04-01",
+      "id": "discovery-5qiC6b2h5YuH5aOv54",
+      "title": "樂齡勇壯玩六力 銀髮podcast 2.0 PLUS招生中 - 台灣好報",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ieGJKemJDcG8tbWg3RWNxdkhVVmp1b0pxWTFWV3haVThJUVdnc1FucTRuRFJsSnB4RTZ2VlFWd09yTlNZWDM4RFpxR2xkdFF5Tzhz?oc=5",
+      "publishedAt": "2024-04-09",
       "matchedQuery": "Podcast 報名 台灣",
       "status": "review_needed",
       "note": null,
       "officialUrl": null
     },
     {
-      "id": "discovery-6aGn55Kw5aKD55qE5L",
-      "title": "【顧環境的人】從反水泥東移到蘇花高到微水力發電｜陶藝老師怎走上環保抗爭之路｜ft.初英山文化產業交流協會常務理事鍾寶珠｜公視我們的島Podcast - 我們的島",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9NUkpYQzlnbHhmN3Q0aE1XRjIwNzVmSHA0YmhUVjdnS0FWNHRtYXRwZkdLbVE0U1FjR2Z5elVSUDBlX1ZjTmNaR0lwY0FkaWotWVBWWA?oc=5",
-      "publishedAt": "2024-03-31",
+      "id": "discovery-cG9kY2FzdOe1gue0je",
+      "title": "Podcast終納入廣播金鐘 報名基本門檻須錄製13集 - 銘報即時新聞",
+      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPRk10eTNtOFp3NTBOZjkwY0FVMWp1VkgwQnF5eC1hZEg1VFRNUUQ3WTlZWmNYelhVQV9wTmlGSVRkZV92aVJZdWJHUktfVVFLOFI5SE5RbFBjM2lfUFgtdnlhZ2tURFZTMlFCR2docFpweHFBNS14UXliNWZibUFNWG9ZSGs1X2JQajl1VXkzc2JjXzlxbllPWGFnb1d5QndkUU00eWVKa2s0ak1hNk1NeGdJaDhiVkQ2UmtOcUhSQWVnd2FmSjdmRV9RRWJuQ0lxcDFqa1RSV3Zxc3dtUHZsV1VYbENKbVJ4aVNqYkZaVGFNcElid3dQcXJPZnEtY2MzNjNqYUFIQ1habDlvazZUamxBSWM0UQ?oc=5",
+      "publishedAt": "2024-04-01",
       "matchedQuery": "Podcast 報名 台灣",
       "status": "review_needed",
       "note": null,
@@ -614,11 +629,21 @@
       "officialUrl": null
     },
     {
-      "id": "discovery-5ZCD57Sg6LW36aCt6Z",
-      "title": "吃素起頭難？台灣首位蔬食Podcast主持人謝豐嶸怎麼看蔬食？ - 食力 foodNEXT",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxb1Q4TjVtQzQwcld6SzVJLTZsaVBoYkJZNHdIOVBSWGtmUTRuVDRPNG1jcUdsZ2N4RUJSbm9salpteEF1XzkyYWhNbVM3NWh1ZFQyYy1Fd2ZGZGFYZGp1UXQ2TU42YkU?oc=5",
-      "publishedAt": "2024-03-09",
-      "matchedQuery": "Podcast 徵件 台灣",
+      "id": "discovery-YXBwbGXmjqjlh7phcH",
+      "title": "Apple 推出 Apple Podcast 轉寫文字功能 - Apple",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbGM2U196aGh5bkloQUtqdFdKdU45Rm15UGxabUJGeXVOanNDV3NKdkFZcmw5T1lmZ2hWbTNCcHRiOEsxRDZmSzQ2UUtGMGptbmRDS0t4eGJfVDBJcDVlUF81REJJVTlvQVhWRW0xYy1DVXpuZUNWTHZqdzR5Y1RqZmlRcldzdDRvVy1JU0JXX1RmR2lZ?oc=5",
+      "publishedAt": "2024-03-05",
+      "matchedQuery": "Podcast 獎 香港",
+      "status": "review_needed",
+      "note": null,
+      "officialUrl": null
+    },
+    {
+      "id": "discovery-56u557ij6Z2S5bm0cG",
+      "title": "竹縣青年Podcast海選播客 歡迎全台15至45歲青年報名徵選 - 中華新聞雲／中華日報",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5zTjNwNi1sSTZUR0RMaFBqOGtDVGl0dHJmWTRta1ZXMlRmcVE1OUdOOHpkQ1llU0pCNHJZR2t0Z2RwRnhPZ0hwY3IwamNmaFNK?oc=5",
+      "publishedAt": "2024-02-26",
+      "matchedQuery": "Podcast 報名 台灣",
       "status": "review_needed",
       "note": null,
       "officialUrl": null
@@ -644,16 +669,6 @@
       "officialUrl": null
     },
     {
-      "id": "discovery-ZGFpbHlwb2RjYXN06a",
-      "title": "【Daily Podcast】香港前「學生動源」召集人鍾翰林離開香港，赴英國申請庇護／以色列民間如何用行動消弭與國內巴勒斯坦人的衝突仇恨？ - 轉角國際udn Global",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGTHFmbVMtbGpmcXYtU2gwS2NOUFY3TmdVck1XemdkTjRlV251MHhrRkZxaEtlZGJnMTBZVmYxZFRkRExXRVJuWkpBelY5ZHYtTHI4ZWcwdTRiQzJ1RjBVZ0xaUV9Rd9IBa0FVX3lxTE5IMEFaRkZmMFVrcUY0N3RubzZJaE51Q09sSGExM3NZMmNFZE5MVV8zcm82S3FmbU9PUlpsU294eDJocFg5YlVvWHVRZzRvVFRkTEhnNy1KRzJ1SVA1eEJOcUV4b2hzbjNmaGhv?oc=5",
-      "publishedAt": "2023-12-29",
-      "matchedQuery": "Podcast 獎 香港",
-      "status": "review_needed",
-      "note": null,
-      "officialUrl": null
-    },
-    {
       "id": "discovery-6Kyb5a6i5buj5pKt6Z",
       "title": "講客廣播電臺推Podcast讓客語走入生活 近30節目元旦接力上線 - 中央社 CNA",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuMC1rVnVDVkxhTnV5QXk2REJ0clN3LTFlZzFNYUs1a0RZc0VnWXBHa25FN0JqcHBjalBCMWw0NzVSTVU2cnRzSXExZWZIb3V5TkVXUHpn?oc=5",
@@ -664,11 +679,21 @@
       "officialUrl": null
     },
     {
-      "id": "discovery-5oiR5YCR5LiA5a625L",
-      "title": "我們一家人臺灣新住力Podcast節目開播 - 台灣民眾電子報",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE16TFlLM09xbzkwMjItbVBwZzk1eDhDYUl1T2hnaEVOV1RFQXl1Q0hmYkUxQVZIZkdkRXlWV21ySndjVURiVm5NUg?oc=5",
-      "publishedAt": "2023-11-16",
+      "id": "discovery-6Kyb5a6i5buj5pKt6Z",
+      "title": "講客廣播電臺推Podcast讓客語走入生活 近30節目元旦接力上線 - hpcf.tw",
+      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNLWx3UGtqRkhwa1lFWm9ScGl6RWhWXzBTbi1STXRmcFEzQ1JpajUzZTJZc0RBbnRyVmVqUjJNSUVuOHZ4ZHdackJ5ZEdaODZLUXJHZ21rMU1rNmllMVZRaGdUWE5NRW9faU5IS0wwYWF5V0RORlZOM3JlUXhJb3BxTFRULXZiZHRRQkM0S01pMTA3TVo5eXI3VjFSQklDa2ZZZTBLdnRvRHVabGVqbVZyR1hJengyaWt1NGVXSDZqcVpMTEJMVVoyOHNFRnFwMDVzYnVGLTduQnBJVldramhhMUV6UjhCT3p0VTY5RHNOdkVDOUhDZkFfTWxsUmlpUzJib3BMS2xhaGowbktjMjRpSjhSdzNOUjNIcDZXaVJNR0t6MkR5WVY5b1JDZm9tYWE5UkVQOF9VQVlDVU9sUWNwNWplSUo4aUl1LWNzTkZ5Zw?oc=5",
+      "publishedAt": "2023-12-24",
       "matchedQuery": "Podcast 徵件 台灣",
+      "status": "review_needed",
+      "note": null,
+      "officialUrl": null
+    },
+    {
+      "id": "discovery-cG9kY2FzdOiVrembhe",
+      "title": "【Podcast】蕭雅全 × 王誌成：入行就遇到大魔王侯孝賢，鏡頭外真功夫， 讓角色活起來 - 報導者The Reporter",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93dHlwMUFudUVxVFlTVGZBbjNyRy1wM2M3Q0MwR2JJcG9ldlZISTcybko5U0pzNnVsenVqeXVfU3l3UjluSThaYzc1RHU3NGREWFhpclh0dGgzWEE?oc=5",
+      "publishedAt": "2023-12-14",
+      "matchedQuery": "播客 獎 台灣",
       "status": "review_needed",
       "note": null,
       "officialUrl": null
@@ -694,6 +719,16 @@
       "officialUrl": null
     },
     {
+      "id": "discovery-5o6o5Ye6cG9kY2FzdO",
+      "title": "推出Podcast「台灣妤會」 賴品妤解密立委小秘密 | 政治 | CTWANT - CTWANT",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZalJaTWpsNjQ3YXdzQ0NzN0hNMnUwMFF1UkI0MTNIcXg4enBPY3drbU1vQ05zSTZXcHlRR09iTnpLcXR6UzhVZUlzM0YxRHfSAVRBVV95cUxPVFF2VkVVX3Y1SlVudUpkQWNqbU12a3BfcDdXSGNZcFNiNWhhZWF1RUZ2WjR6STVsbTZEZVRMWTZleXJpSi1vbjFkU0RxR2VjWm5Ja0c?oc=5",
+      "publishedAt": "2023-10-02",
+      "matchedQuery": "播客 獎 台灣",
+      "status": "review_needed",
+      "note": null,
+      "officialUrl": null
+    },
+    {
       "id": "discovery-5q2j6IGy6KiKMjAyM3",
       "title": "【正聲訊】《2023 Podcast YeAr播客年會》活動預告 10/2開放報名！ - 正聲廣播電台",
       "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE92LWtrRnVHM2E1VVlOMHZKTVg2dUdCWDJIMFBEMi04QXlBOHAyUmFTY0xMcUZQVWh4Y0xTTldHMlIwSzQy?oc=5",
@@ -714,21 +749,31 @@
       "officialUrl": null
     },
     {
-      "id": "discovery-6JGJ5LiZ5oiQ55W25L",
-      "title": "葉丙成當「不良大叔」，為何勇奪Podcast不分類第一名？ - 遠見雜誌",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9nYVdmSVpSWXAwXzV3WDJSTFQyQjUyMUZ6bHBEV0dQcm5FRG5wX01mZlJkSmFWWXNHcl9PdG9sQy16YUt2a3hiSzFXb2hEQQ?oc=5",
-      "publishedAt": "2023-09-24",
-      "matchedQuery": "Podcast 徵件 台灣",
+      "id": "discovery-5YaN5aSx5LiA5qO15p",
+      "title": "再失一棵搖錢樹 哈利梅根Podcast節目名商標註冊遭拒 - 自由財經",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkaUFWVWxLcXlKUjZKTXl1ejdTNm9iczFaNEdSbUJFcXlIdWp6LTVBMXM0bVd0LXBFS1BETm8tR0ZNdXZwQ1U4ekc0WnZOeDAzaHplaTZhcjB3NnBpWXp3?oc=5",
+      "publishedAt": "2023-06-22",
+      "matchedQuery": "播客 獎 台灣",
       "status": "review_needed",
       "note": null,
       "officialUrl": null
     },
     {
-      "id": "discovery-57SA6YyE5Zyf5ZywMj",
-      "title": "紀錄土地25年 獲總統文化社會改革獎｜公視我們的島Podcast番外篇 - 我們的島",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tNHhBb0RZOHgxaDdzd21JSUE0dWpqNkJpa0NXalNiclFXYWNTNmVGU2ZkTEQwM2QxZ0tUUzIxVDFsOWdVN2NuU1Vja0x4RUp3UkhvbA?oc=5",
-      "publishedAt": "2023-07-24",
-      "matchedQuery": "Podcast 獎 台灣",
+      "id": "discovery-c3BvdGlmeXBvZGNhc3",
+      "title": "Spotify podcast被取消！ 哈利梅根夫婦究竟靠什麼維生？ - ELLE HK",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WSlVuU0lFczIxTWpUYkxrYVFobURfR1p6QjVjQzB1UjFHQTFsLU9fa1R5ZVJFMFRzWlNxUG5IZW9nNENHUUZaZ2pIVTdLczlVazZXR3JHdXBlbFBBR2JfT2praklCdHktWkVnOElpak9na2lPN3c?oc=5",
+      "publishedAt": "2023-06-20",
+      "matchedQuery": "Podcast 獎 香港",
+      "status": "review_needed",
+      "note": null,
+      "officialUrl": null
+    },
+    {
+      "id": "discovery-5Zyo5paw5YyX6YGHam",
+      "title": "在新北遇jam愛唱歌的運將 新北市文化基金會Podcast 6/15上線帶你認識尚鮮活ㄟ新北文化 - 中央社 CNA",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTTHJQNUR3UkZodmdWMWZKalhZQUtFTzJyUmlpUUlMUzBEcnpHVzJleG0xeTZxSEo0MndXNklPdTBONURUM2RVTmZrUHE4UWE2ZGNGcFV3?oc=5",
+      "publishedAt": "2023-06-15",
+      "matchedQuery": "Podcast 報名 台灣",
       "status": "review_needed",
       "note": null,
       "officialUrl": null
@@ -744,61 +789,21 @@
       "officialUrl": null
     },
     {
-      "id": "discovery-5YKz5o6IcG9kY2FzdO",
-      "title": "傳授Podcast經營心法 謝豐嶸Zong不藏私：做就對了、用聲音陪伴聽眾 - 客新聞",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9POU1tQnJ5MDRSS0RtMDZmMzU2bzVaRHN4V0ZmRFV6Q1dHYldndXdIR3FvRGZWMDUtcy1vTFlqdEFFbkNkYjdTdEYyWFJXMEk?oc=5",
-      "publishedAt": "2023-05-27",
-      "matchedQuery": "播客 報名 台灣",
+      "id": "discovery-ZXAzM-aZuuaFp-iDve",
+      "title": "#EP33 『智慧能源』超夯投身綠能『錢』景光明ft.義電智慧能源台灣技術部部長羅士展| 科技島Podcast - 科技島",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zbmpaMW9ucWoxcUlyWWdsX3JlUFptd2EwQW1xX2RYVmh0TjFjR1dRSV9rcmRfbVd2UDlXSjNCUERRVG1KN0NRZDJVLTloakNMcGtmWg?oc=5",
+      "publishedAt": "2023-05-26",
+      "matchedQuery": "Podcast 獎 台灣",
       "status": "review_needed",
       "note": null,
       "officialUrl": null
     },
     {
-      "id": "discovery-6IiH5pmC5L-x6YCycG",
-      "title": "與時俱進，Podcast《請聽，哈佛管理學！》破千萬下載 - 遠見雜誌",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4OURLa2hTaGJld1pmZW94WWszLUpFakdKOGdENmJvNWdsXzRUZFhiYzdjUmpWZEoybGZIZmZwQjlVYmxKMUVETjZOT1lIQQ?oc=5",
-      "publishedAt": "2023-05-25",
-      "matchedQuery": "Podcast 徵件 台灣",
-      "status": "review_needed",
-      "note": null,
-      "officialUrl": null
-    },
-    {
-      "id": "discovery-6buD5YGJ5ZOy6IiH5Y",
-      "title": "黃偉哲與台南高工校長陳啟聰Podcast暢談青少年職涯規劃 - 台灣民眾電子報",
-      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1XYllYUXVzbzNlWjBFTll1RjBOZWQ3RXlOLUk4aVV3VUNQRGVsMk50azFqTk1sOVpHeHhtRk9McFJlVlk?oc=5",
-      "publishedAt": "2023-04-24",
-      "matchedQuery": "Podcast 報名 台灣",
-      "status": "review_needed",
-      "note": null,
-      "officialUrl": null
-    },
-    {
-      "id": "discovery-5paw5L2P5rCR5Ym15o",
-      "title": "新住民創意Podcast營 學習在網路時代用聲音打造影響力 - 蕃新聞",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMYTFQLUViWkRsNmhaYWNhR2h4NG1DWjBDT3U1eGU5ZVhkaWlSSnNxQVNvTDlDTmFna1c2OHdkWi1YUnd0T2otQWJfR2FmbmNKX2c?oc=5",
-      "publishedAt": "2023-03-06",
-      "matchedQuery": "Podcast 報名 台灣",
-      "status": "review_needed",
-      "note": null,
-      "officialUrl": null
-    },
-    {
-      "id": "discovery-5paw5LiW5Luj5o6o5o",
-      "title": "「新」世代推手 竹縣新住民Podcast節目培力課程報名囉 - 自由時報",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TbzZCSFVBX0RsN25KY0RhUU1zNlhCSGw1Wnd4ei1kaVNsQXU1ZUg5LVNRdkxBaDQtc0o2dVVMZXRlMVhnMlVLOVpXQ1I5eEJBcWRpYlRLcW9jVzZ1RW1rUzFkUzPSAWpBVV95cUxNQzBTZFppeDhOOXNSMDVCQ3NYTzNBZ3BwdTY3NkQ0TGMzejhWRXladlV4U1JaYTh6N1N2a1BiSUxPNmJUdFlrU2xpZkhJYmEteUIxS01jMHM5UTJidEFKWndOQU9wZUFSM0tn?oc=5",
-      "publishedAt": "2023-02-19",
-      "matchedQuery": "Podcast 報名 台灣",
-      "status": "review_needed",
-      "note": null,
-      "officialUrl": null
-    },
-    {
-      "id": "discovery-5b6e5a246Zmi5Yiw5r",
-      "title": "從學院到流行媒體！Podcast「帝國大學臺灣文學部」讓文學更貼近聽眾 - 蕃新聞",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE80ZjN6Z24xemdVaEhnODVnRzBuaXZpR3BkYy01RWd2dl8yMkhxWVktcXgxdFVUOHFjUVpCX3liaEhoYTBuVXdtakZGREdJdWNSX3c?oc=5",
-      "publishedAt": "2022-11-29",
-      "matchedQuery": "Podcast 報名 台灣",
+      "id": "discovery-56ys5LiA6YqA6KGM5p",
+      "title": "第一銀行攜手SoundOn打造公股首家 ESG Podcast！聽阿KEN、莎莎與你聊「新」事 - 電腦DIY",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kNXE4Y1E1NDdzdU9Sd1hvdzRoRUczdU5iT3BFY1lBQ0xmVmgtUHprVjFZVXBYZ0lqRzBaLTdONkszY1BWVy1CQXhvNU1QVmRDbl9UYU43SjF1cGNQUFdSQg?oc=5",
+      "publishedAt": "2023-05-23",
+      "matchedQuery": "播客 獎 台灣",
       "status": "review_needed",
       "note": null,
       "officialUrl": null
